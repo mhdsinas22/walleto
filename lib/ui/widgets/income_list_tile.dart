@@ -19,6 +19,7 @@ class IncomeListTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    print("kfskfnsd");
     final colorScheme = Theme.of(context).colorScheme;
 
     // Determine if any action buttons will be shown
